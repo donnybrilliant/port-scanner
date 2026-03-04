@@ -1,0 +1,17 @@
+[package]
+name = "rust-port-scanner"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+crossterm = "0.29"
+dialoguer = "0.12"
+if-addrs = "0.13"
+ipnet = "2.10"
+local-ip-address = "0.6"
+ratatui = "0.29"
+regex = "1.12"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.44", features = ["full"] }
